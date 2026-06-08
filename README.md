@@ -98,14 +98,13 @@
 
 **方式一（推荐）—— 使用 Git：**
 ```bash
-git clone https://github.com/你的用户名/你的仓库名.git
-cd 你的仓库名
+git clone https://github.com/7jkpddbt42-star/my-second-superrrrrr-brain.git
+cd my-second-superrrrrr-brain
 ```
 
-**方式二 —— 下载 ZIP：**
+**方式二 —— 下载 app.py：**
 1. 打开 GitHub 仓库页面
-2. 点击绿色「Code」按钮 → 选择「Download ZIP」
-3. 解压到任意文件夹
+2. 点击绿色「Code」按钮 → 选择「Download」
 
 ### 第三步：启动程序
 
